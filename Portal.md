@@ -1,6 +1,7 @@
 Currently known portal ID's are:
 
 | Portal | ID |  
+| --- | --- |
 | runic (giants, wired) | 0x01 0x3D |
 | runic (giants, wired) | 0x01 0x3C |  
 | runic (battlegrounds) | 0x01 0x40 |  
